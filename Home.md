@@ -1,7 +1,7 @@
 Welcome to the DotnetTemplate wiki!
 
 
-How to Install dotnet template in Visual Studio 2023? 
+# How to Install dotnet template in Visual Studio 2023? 
 
 using dotnet cli commend to install our temaplate from PMC in visual studio. 
 
