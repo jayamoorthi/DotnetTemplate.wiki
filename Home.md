@@ -19,6 +19,8 @@ Project structure has been created with that Clean architecture template format.
 
 <img width="368" alt="image" src="https://github.com/jayamoorthi/DotnetTemplate/assets/41425769/54535b8d-fb3e-42cd-bcc1-fc5f98573a85">
 
+
+
 <img width="365" alt="image" src="https://github.com/jayamoorthi/DotnetTemplate/assets/41425769/fbf98ca8-c6e4-4c50-b9dc-907a9846754c">
 
 
