@@ -1,5 +1,8 @@
 Welcome to the DotnetTemplate wiki!
 
+What is use of templates ?
+
+dotnet templates are used for development to create project structure in that specfic formats quickly, It's has been generated project code automatically for developers. we can also use build in templates. 
 
 # How to Install dotnet template in Visual Studio 2023? 
 
